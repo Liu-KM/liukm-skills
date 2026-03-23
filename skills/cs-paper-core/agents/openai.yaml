@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS Paper Core"
+  short_description: "Draft core CS/ML paper structure and sections"
+  default_prompt: "Use $cs-paper-core to turn my research notes into a NeurIPS-style paper draft."

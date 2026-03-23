@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS Citation Grounding"
+  short_description: "Verify citations and ground claims to sources"
+  default_prompt: "Use $cs-citation-grounding to verify these citations and fetch safe BibTeX entries."

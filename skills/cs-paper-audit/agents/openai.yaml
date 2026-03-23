@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS Paper Audit"
+  short_description: "Audit CS/ML paper claims, clarity, and style"
+  default_prompt: "Use $cs-paper-audit to review this paper draft for overclaim, gaps, and writing issues."

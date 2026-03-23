@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS Venue Submission"
+  short_description: "Check NeurIPS submission readiness and risks"
+  default_prompt: "Use $cs-venue-submission to check whether this paper is submission-ready for NeurIPS."
