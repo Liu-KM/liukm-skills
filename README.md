@@ -1,19 +1,19 @@
 # liukm-skills
 
-Personal Codex skills repository for paper writing and paper review workflows.
+这是我的个人 Codex skill 仓库，主要用于论文写作、论文审稿和投稿检查相关工作流。
 
-## Included skills
+## 当前包含的 skill
 
 - `cs-paper-core`
 - `cs-paper-audit`
 - `cs-citation-grounding`
 - `cs-venue-submission`
 
-These skills live under `skills/` so they can be installed from GitHub by path.
+这些 skill 都放在 `skills/` 目录下，因此可以直接按 GitHub 路径安装。
 
-## Install on another machine
+## 在另一台机器上安装
 
-Run:
+执行下面的命令：
 
 ```bash
 python ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
@@ -24,37 +24,37 @@ python ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github
   --path skills/cs-venue-submission
 ```
 
-After installation, restart Codex so the new skills are picked up.
+安装完成后，重启 Codex，让新 skill 生效。
 
-## Update this repo after editing local skills
+## 本地 skill 更新后同步到这个仓库
 
-This repository includes `sync_skills.sh`, which copies selected skills from the local Codex skills directory into this repo.
+这个仓库包含一个 `sync_skills.sh` 脚本，用来把本机 Codex skill 目录中的指定 skill 同步到当前仓库。
 
-Default source directory:
+默认来源目录是：
 
 ```bash
 ~/.codex/skills
 ```
 
-Sync the default paper-writing skill set:
+同步默认的论文写作相关 skill：
 
 ```bash
 ./sync_skills.sh
 ```
 
-Sync only specific skills:
+只同步指定的 skill：
 
 ```bash
 ./sync_skills.sh cs-paper-core cs-paper-audit
 ```
 
-If needed, override the source root with `CODEX_HOME`:
+如果需要，也可以通过 `CODEX_HOME` 覆盖默认来源目录：
 
 ```bash
 CODEX_HOME=/path/to/.codex ./sync_skills.sh
 ```
 
-Then commit and push:
+同步完成后，再执行正常的 git 提交和推送：
 
 ```bash
 git add .
