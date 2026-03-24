@@ -10,6 +10,10 @@ DEFAULT_SKILLS=(
   "cs-paper-audit"
   "cs-citation-grounding"
   "cs-venue-submission"
+  "brainstorming"
+  "systematic-debugging"
+  "verification-before-completion"
+  "writing-plans"
 )
 
 if [[ $# -gt 0 ]]; then

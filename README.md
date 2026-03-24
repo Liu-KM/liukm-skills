@@ -1,6 +1,6 @@
 # liukm-skills
 
-这是我的个人 Codex skill 仓库，主要用于论文写作、论文审稿和投稿检查相关工作流。
+这是我的个人 Codex skill 仓库，包含论文写作相关 workflow，也包含常用的通用开发 workflow。
 
 ## 当前包含的 skill
 
@@ -8,6 +8,10 @@
 - `cs-paper-audit`
 - `cs-citation-grounding`
 - `cs-venue-submission`
+- `brainstorming`
+- `systematic-debugging`
+- `verification-before-completion`
+- `writing-plans`
 
 这些 skill 都放在 `skills/` 目录下，因此可以直接按 GitHub 路径安装。
 
@@ -21,7 +25,11 @@ python ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github
   --path skills/cs-paper-core \
   --path skills/cs-paper-audit \
   --path skills/cs-citation-grounding \
-  --path skills/cs-venue-submission
+  --path skills/cs-venue-submission \
+  --path skills/brainstorming \
+  --path skills/systematic-debugging \
+  --path skills/verification-before-completion \
+  --path skills/writing-plans
 ```
 
 安装完成后，重启 Codex，让新 skill 生效。
@@ -36,7 +44,7 @@ python ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github
 ~/.codex/skills
 ```
 
-同步默认的论文写作相关 skill：
+同步默认的全部常用 skill：
 
 ```bash
 ./sync_skills.sh
